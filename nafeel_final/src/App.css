@@ -1,0 +1,64 @@
+*
+{
+  margin: 0;
+  padding: 0;
+    
+}
+.success-toast {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: #4caf50;
+  color: white;
+  padding: 16px 24px;
+  border-radius: 10px;
+  font-weight: 600;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+  animation: slideIn 0.5s ease;
+  z-index: 9999;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+/* 🔥 wrapper for gradient ring */
+.logo-wrapper {
+  padding: 2px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ✅ single clean image style */
+.logo-img {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: white;
+}
+
+/* 🔥 fix text alignment */
+.logo-text {
+  font-weight: bold;
+  font-size: 20px;
+  line-height: 1;
+  margin: 0;
+  position: relative;
+  top: -2px; /* 🔥 adjust if needed (-1 to -3px) */
+}

@@ -1,0 +1,158 @@
+.dashboard-page {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #eef3fc 0%, #f9fbfd 100%);
+  padding: 32px;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.dashboard-hero {
+  display: flex;
+  align-items: center;
+  margin-bottom: 32px;
+  padding: 32px;
+  border-radius: 32px;
+  background: linear-gradient(135deg, rgba(55, 111, 249, 0.95), rgba(72, 192, 255, 0.95));
+  color: white;
+  box-shadow: 0 30px 80px rgba(47, 87, 212, 0.12);
+}
+
+.hero-copy h1 {
+  font-size: 3rem;
+  margin: 0 0 16px;
+  line-height: 1.05;
+}
+
+.hero-copy p {
+  max-width: 560px;
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0;
+}
+
+.hero-badge {
+  display: inline-flex;
+  padding: 0.65rem 1rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.15);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 24px;
+}
+
+.profile-panel,
+.insight-panel {
+  background: white;
+  border-radius: 28px;
+  padding: 28px;
+  box-shadow: 0 20px 60px rgba(51, 91, 171, 0.08);
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.panel-header h2 {
+  margin: 0;
+  font-size: 1.45rem;
+  color: #1c2738;
+}
+
+.panel-subtitle {
+  color: #667085;
+  margin-top: 6px;
+}
+
+.profile-content {
+  display: grid;
+  gap: 18px;
+}
+
+.profile-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 22px;
+  border-radius: 20px;
+  background: #f7f9fe;
+}
+
+.profile-row span {
+  color: #7b8ca4;
+  font-size: 0.95rem;
+}
+
+.profile-row strong {
+  color: #111827;
+}
+
+.status-pill {
+  display: inline-flex;
+  padding: 0.5rem 0.85rem;
+  border-radius: 999px;
+  background: #e9f7f4;
+  color: #0f6f5a;
+  font-size: 0.9rem;
+  letter-spacing: 0.01em;
+}
+
+.insight-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.insight-card {
+  background: #f5f7ff;
+  padding: 20px;
+  border-radius: 22px;
+  border: 1px solid rgba(66, 106, 255, 0.08);
+}
+
+.insight-card span {
+  display: block;
+  color: #6b7280;
+  margin-bottom: 8px;
+  font-size: 0.88rem;
+}
+
+.insight-card strong {
+  font-size: 1.1rem;
+  color: #111827;
+}
+
+@media (max-width: 1024px) {
+  .dashboard-hero,
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .dashboard-page {
+    padding: 20px;
+  }
+
+  .hero-copy h1 {
+    font-size: 2.4rem;
+  }
+
+  .hero-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .insight-grid {
+    grid-template-columns: 1fr;
+  }
+}

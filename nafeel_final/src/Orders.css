@@ -1,0 +1,273 @@
+/* PAGE BACKGROUND */
+.orders-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+/* BACK BUTTON */
+.back-btn {
+  background: #fff;
+  color: #667eea;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+  background: #f8f9fa;
+  transform: translateY(-2px);
+}
+
+/* MAIN CONTAINER */
+.orders-container {
+  max-width: 1200px; /* 🔥 widened */
+  margin: 0 auto;
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.orders-container h1 {
+  color: #333;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+/* EMPTY STATE */
+.no-orders {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.no-orders p {
+  color: #666;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.no-orders button {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.no-orders button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+/* 🔥 GRID LAYOUT */
+.orders-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 🔥 3 per row */
+  gap: 20px;
+}
+
+/* CARD */
+.order-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 16px;
+  background: #fff;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.order-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* HEADER */
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.order-info h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #333;
+}
+
+.order-id {
+  font-size: 12px;
+  color: #666;
+}
+
+.order-date {
+  font-size: 11px;
+  color: #999;
+}
+
+/* STATUS */
+.order-status {
+  text-align: right;
+}
+
+.status {
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+/* STATUS COLORS */
+.status.placed {
+  background: #e3f2fd;
+  color: #1976d2;
+}
+
+.status.preparing {
+  background: #fff3e0;
+  color: #f57c00;
+}
+
+.status.ready {
+  background: #e8f5e8;
+  color: #388e3c;
+}
+
+.status.delivered {
+  background: #f3e5f5;
+  color: #7b1fa2;
+}
+
+/* ITEMS */
+.order-items {
+  margin: 10px 0;
+}
+
+.order-item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  padding: 5px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.order-item:last-child {
+  border-bottom: none;
+}
+
+.item-name {
+  flex: 1;
+}
+
+.item-quantity {
+  margin-right: 8px;
+  color: #666;
+}
+
+.item-price {
+  font-weight: 600;
+}
+
+/* SUMMARY */
+.order-summary {
+  border-top: 1px solid #e0e0e0;
+  padding-top: 10px;
+  margin-top: 10px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.summary-row.total {
+  font-weight: 600;
+  font-size: 14px;
+  border-top: 1px solid #e0e0e0;
+  padding-top: 6px;
+  margin-top: 6px;
+}
+
+/* LOADING */
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50vh;
+  color: white;
+  font-size: 18px;
+}
+
+/* LOGIN REQUIRED */
+.login-required {
+  text-align: center;
+  padding: 80px 20px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.login-icon {
+  font-size: 4rem;
+  margin-bottom: 20px;
+}
+
+.login-required h1 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.login-required p {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.login-btn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+/* 🔥 RESPONSIVE */
+@media (max-width: 1024px) {
+  .orders-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .orders-list {
+    grid-template-columns: 1fr;
+  }
+
+  .orders-container {
+    padding: 15px;
+  }
+
+  .order-header {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .order-status {
+    text-align: left;
+  }
+}
